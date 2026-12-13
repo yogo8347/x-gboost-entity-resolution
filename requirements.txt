@@ -9,3 +9,8 @@ psutil
 xgboost==3.2.0
 optuna==5.0.0
 pytest
+scikit-learn  # metrics and TF-IDF used by several src/ scripts
+
+# Optional, only for the experiment scripts (not the main pipeline):
+# sparse_dot_topn   # src/hybrid_block.py, src/tfidf_block_dev.py
+# torch, transformers   # cross-encoder: src/cross_encoder.py, src/ce_probe.py (GPU recommended; see cloud_package6/requirements.txt)

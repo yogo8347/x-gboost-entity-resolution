@@ -1,6 +1,6 @@
 """Strict data-leakage tests for the entity-resolution pipeline.
 
-Run from student_resource/:   python -m pytest tests/test_leakage.py -v -s
+Run from the repository root:   python -m pytest tests/test_leakage.py -v -s
 
 The validation design being tested:
   * S1 entities are split by a deterministic hash: 80% TRAIN fold, 20% HELD-OUT (validation) fold.

@@ -69,7 +69,8 @@ After the challenge I measured where the remaining score is lost on the held-out
 |---|---|
 | `src/` | the pipeline: normalisation, blocking, features, stage 1 and 2, markers, drift and overfitting checks, `run_*.sh` drivers for each version |
 | `src/gap_analysis.py` | post-challenge loss breakdown and decoy-offset check on the held-out fold |
-| `tests/test_leakage.py` | 36 leakage checks (`python -m pytest tests -v`) |
+| `tests/test_leakage.py` | 36 leakage checks (`python -m pytest tests -v`); those that read the challenge data are skipped when it is absent |
+| `tests/test_model_files.py` | the shipped models load and predict (no data needed) |
 | `cloud_package*/` | Kaggle GPU notebooks for the cross-encoders (`cloud_package2` = v12) and the rejected experiments |
 | `data/` | trained models: `model.txt` (stage 1), `model2v12_lgb.txt` + `stage2v12_final.json` (final stage 2) |
 | `docs/SOLUTION_WRITEUP.md` | full technical write-up: analysis, methodology, results, error analysis |
